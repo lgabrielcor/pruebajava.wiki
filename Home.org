@@ -1,0 +1,2 @@
+Comicco es la primera fase del proyecto, tiene un modulo de tipo de articulo y un modulo de artículos
+
