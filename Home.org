@@ -1,2 +1,11 @@
 Comicco es la primera fase del proyecto, tiene un modulo de tipo de articulo y un modulo de artículos
 
+[[https://user-images.githubusercontent.com/3127129/48297337-7d569b80-e473-11e8-9709-ac3e72882d29.png]]
+
+[[https://user-images.githubusercontent.com/3127129/48297338-7d569b80-e473-11e8-936b-613e43cc5625.png]]
+
+[[https://user-images.githubusercontent.com/3127129/48297339-7d569b80-e473-11e8-84d5-148cd5dc60cf.png]]
+
+[[https://user-images.githubusercontent.com/3127129/48297340-7d569b80-e473-11e8-92d9-0c86862121f0.png]]
+
+
